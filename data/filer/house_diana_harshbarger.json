@@ -1121,11 +1121,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": 10.21,
-        "public_gain_pct": -8.51,
-        "total_gain_pct": 0.84,
+        "public_gain_pct": -9.16,
+        "total_gain_pct": 0.12,
         "p_trade": 223.9,
         "p_file": 246.77,
-        "p_current": 225.78,
+        "p_current": 224.17,
         "lag_days": 34,
         "verdict": "front_loaded"
       }
