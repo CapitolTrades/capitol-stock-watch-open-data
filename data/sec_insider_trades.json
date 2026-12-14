@@ -14,6 +14,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "GRNT",
+    "company_name": "Granite Ridge Resources, Inc.",
+    "insider_name": "Perry Griffin",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-14",
+    "shares": 20000,
+    "price": 4.74,
+    "value": 94800,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1950683/000162828026078761/0001628280-26-078761-index.htm"
+  },
+  {
+    "ticker": "BGH",
+    "company_name": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND",
+    "insider_name": "Mulhern Mark F",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-14",
+    "shares": 21000,
+    "price": 11.91,
+    "value": 250110,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1521404/000122520826009654/0001225208-26-009654-index.htm"
+  },
+  {
     "ticker": "BBDC",
     "company_name": "Barings BDC, Inc.",
     "insider_name": "Mulhern Mark F",
@@ -597,6 +627,21 @@
     "price": 67.25,
     "value": 67250,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1964476/000196447626000006/0001964476-26-000006-index.htm"
+  },
+  {
+    "ticker": "PRTA",
+    "company_name": "PROTHENA CORP PUBLIC LTD CO",
+    "insider_name": "Scully William P",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-10",
+    "filing_date": "2026-12-14",
+    "shares": 50000,
+    "price": 8.06,
+    "value": 403250,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000029/0001045463-26-000029-index.htm"
   },
   {
     "ticker": "AFL",
@@ -33846,6 +33891,21 @@
     "price": 4.13,
     "value": 10325,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1868337/000095010326018613/0000950103-26-018613-index.htm"
+  },
+  {
+    "ticker": "GRNT",
+    "company_name": "Granite Ridge Resources, Inc.",
+    "insider_name": "Perry Griffin",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-05-18",
+    "filing_date": "2026-12-14",
+    "shares": 100000,
+    "price": 5.49,
+    "value": 549000,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1950683/000162828026078761/0001628280-26-078761-index.htm"
   },
   {
     "ticker": "AMZN",
