@@ -1,4 +1,5 @@
 filer_name,chamber,party,state,transaction_date,filing_date,disclosure_delay_days,is_late_filing,ticker,asset_name,security_type,transaction_type,amount_range,amount_min_usd,amount_max_usd,filing_url
+Nancy Pelosi,house,D,CA,2026-11-16,2026-12-11,25,No,,1635 Chestnut Street,stock,Purchase,"$1,000,001 - $5,000,000",1000001,5000000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf
 David J. Taylor,house,R,OH,2026-12-09,2026-12-10,1,No,T,AT&T Inc.,stock,Sale (Full),"$1,001 - $15,000",1001,15000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf
 David J. Taylor,house,R,OH,2026-12-09,2026-12-10,1,No,T,AT&T Inc.,stock,Sale (Full),"$1,001 - $15,000",1001,15000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf
 David J. Taylor,house,R,OH,2026-12-09,2026-12-10,1,No,JPM,JP Morgan Chase & Co. Common Stock,stock,Purchase,"$1,001 - $15,000",1001,15000,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf
