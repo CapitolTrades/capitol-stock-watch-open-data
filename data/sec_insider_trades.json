@@ -14,6 +14,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "GRNT",
+    "company_name": "Granite Ridge Resources, Inc.",
+    "insider_name": "Miller Matthew Reade",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-14",
+    "shares": 10358,
+    "price": 4.73,
+    "value": 48993,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1951282/000162828026078808/0001628280-26-078808-index.htm"
+  },
+  {
+    "ticker": "LKFN",
+    "company_name": "LAKELAND FINANCIAL CORP",
+    "insider_name": "Welch M Scott",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-14",
+    "shares": 10000,
+    "price": 54.29,
+    "value": 542897,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1189422/000118942226000039/0001189422-26-000039-index.htm"
+  },
+  {
     "ticker": "TSEM",
     "company_name": "TOWER SEMICONDUCTOR LTD",
     "insider_name": "Racanelli Marco",
