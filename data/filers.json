@@ -114,7 +114,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 38,
     "post_filing_win_rate": 49,
-    "post_filing_avg_return": -1.7,
+    "post_filing_avg_return": -1.6,
     "pre_filing_avg_gain": 2.5,
     "post_filing_sample_size": 163,
     "is_followable": false
@@ -143,11 +143,11 @@
     "net_worth_tier": "High Net Worth ($10M-$50M)",
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 49,
-    "post_filing_win_rate": 54,
+    "post_filing_win_rate": 55,
     "post_filing_avg_return": 27,
     "pre_filing_avg_gain": 2.9,
     "post_filing_sample_size": 431,
-    "is_followable": false
+    "is_followable": true
   },
   {
     "id": "house_lisa_mcclain",
@@ -264,7 +264,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 18,
     "post_filing_win_rate": 70,
-    "post_filing_avg_return": 81.4,
+    "post_filing_avg_return": 81.2,
     "pre_filing_avg_gain": 4.6,
     "post_filing_sample_size": 286,
     "is_followable": true
@@ -354,7 +354,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 24,
     "post_filing_win_rate": 67,
-    "post_filing_avg_return": 88,
+    "post_filing_avg_return": 88.1,
     "pre_filing_avg_gain": 1.5,
     "post_filing_sample_size": 345,
     "is_followable": true
@@ -594,7 +594,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 56,
     "post_filing_win_rate": 45,
-    "post_filing_avg_return": -2.2,
+    "post_filing_avg_return": -2.3,
     "pre_filing_avg_gain": 15.7,
     "post_filing_sample_size": 388,
     "is_followable": false
@@ -714,7 +714,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 41,
     "post_filing_win_rate": 95,
-    "post_filing_avg_return": 172,
+    "post_filing_avg_return": 172.1,
     "pre_filing_avg_gain": -0.2,
     "post_filing_sample_size": 231,
     "is_followable": true
@@ -894,7 +894,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 39,
     "post_filing_win_rate": 82,
-    "post_filing_avg_return": 115.5,
+    "post_filing_avg_return": 115.4,
     "pre_filing_avg_gain": -0.2,
     "post_filing_sample_size": 138,
     "is_followable": true
@@ -924,7 +924,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 34,
     "post_filing_win_rate": 78,
-    "post_filing_avg_return": 120.4,
+    "post_filing_avg_return": 120.2,
     "pre_filing_avg_gain": -4.6,
     "post_filing_sample_size": 85,
     "is_followable": true
@@ -1434,7 +1434,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 109,
     "post_filing_win_rate": 74,
-    "post_filing_avg_return": 70.5,
+    "post_filing_avg_return": 70.4,
     "pre_filing_avg_gain": 5,
     "post_filing_sample_size": 111,
     "is_followable": true
@@ -1884,7 +1884,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 113,
     "post_filing_win_rate": 70,
-    "post_filing_avg_return": 47.1,
+    "post_filing_avg_return": 47,
     "pre_filing_avg_gain": -7.3,
     "post_filing_sample_size": 10,
     "is_followable": true
@@ -2094,7 +2094,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 159,
     "post_filing_win_rate": 100,
-    "post_filing_avg_return": 379,
+    "post_filing_avg_return": 378.9,
     "pre_filing_avg_gain": 0.2,
     "post_filing_sample_size": 47,
     "is_followable": true
@@ -2484,7 +2484,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 16,
     "post_filing_win_rate": 0,
-    "post_filing_avg_return": -7.7,
+    "post_filing_avg_return": -7.6,
     "pre_filing_avg_gain": -5.7,
     "post_filing_sample_size": 2,
     "is_followable": false
@@ -2964,7 +2964,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 118,
     "post_filing_win_rate": 77,
-    "post_filing_avg_return": 82.3,
+    "post_filing_avg_return": 82.4,
     "pre_filing_avg_gain": 7.8,
     "post_filing_sample_size": 48,
     "is_followable": true
@@ -3024,7 +3024,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 173,
     "post_filing_win_rate": 78,
-    "post_filing_avg_return": 170.6,
+    "post_filing_avg_return": 170.7,
     "pre_filing_avg_gain": -0.1,
     "post_filing_sample_size": 109,
     "is_followable": true
@@ -4644,7 +4644,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 46,
     "post_filing_win_rate": 73,
-    "post_filing_avg_return": 48.5,
+    "post_filing_avg_return": 48.4,
     "pre_filing_avg_gain": 73.1,
     "post_filing_sample_size": 15,
     "is_followable": true
@@ -4824,7 +4824,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 269,
     "post_filing_win_rate": 85,
-    "post_filing_avg_return": 294.2,
+    "post_filing_avg_return": 294.3,
     "pre_filing_avg_gain": 1.2,
     "post_filing_sample_size": 40,
     "is_followable": true
@@ -4913,7 +4913,7 @@
     "net_worth_tier": "Affluent ($2M-$10M)",
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 271,
-    "post_filing_win_rate": 89,
+    "post_filing_win_rate": 91,
     "post_filing_avg_return": 154.5,
     "pre_filing_avg_gain": 5.3,
     "post_filing_sample_size": 47,
@@ -5274,7 +5274,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 132,
     "post_filing_win_rate": 100,
-    "post_filing_avg_return": 65.7,
+    "post_filing_avg_return": 65.6,
     "pre_filing_avg_gain": -3.7,
     "post_filing_sample_size": 3,
     "is_followable": false
@@ -5994,7 +5994,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 340,
     "post_filing_win_rate": 86,
-    "post_filing_avg_return": 271.5,
+    "post_filing_avg_return": 271.6,
     "pre_filing_avg_gain": -6.2,
     "post_filing_sample_size": 7,
     "is_followable": true
@@ -6174,7 +6174,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 290,
     "post_filing_win_rate": 80,
-    "post_filing_avg_return": 112.5,
+    "post_filing_avg_return": 112.6,
     "pre_filing_avg_gain": -1.7,
     "post_filing_sample_size": 10,
     "is_followable": true
@@ -6264,7 +6264,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 341,
     "post_filing_win_rate": 82,
-    "post_filing_avg_return": 150.8,
+    "post_filing_avg_return": 150.9,
     "pre_filing_avg_gain": 1.2,
     "post_filing_sample_size": 17,
     "is_followable": true
@@ -6684,7 +6684,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 66,
     "post_filing_win_rate": 100,
-    "post_filing_avg_return": 299.6,
+    "post_filing_avg_return": 299.8,
     "pre_filing_avg_gain": -2.1,
     "post_filing_sample_size": 4,
     "is_followable": false
@@ -6714,7 +6714,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 343,
     "post_filing_win_rate": 93,
-    "post_filing_avg_return": 229.2,
+    "post_filing_avg_return": 229.3,
     "pre_filing_avg_gain": 2.4,
     "post_filing_sample_size": 14,
     "is_followable": true
@@ -6864,7 +6864,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 207,
     "post_filing_win_rate": 83,
-    "post_filing_avg_return": 32.3,
+    "post_filing_avg_return": 32.1,
     "pre_filing_avg_gain": -5.4,
     "post_filing_sample_size": 6,
     "is_followable": true
@@ -7134,7 +7134,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 346,
     "post_filing_win_rate": 100,
-    "post_filing_avg_return": 141.8,
+    "post_filing_avg_return": 141.2,
     "pre_filing_avg_gain": -3.5,
     "post_filing_sample_size": 2,
     "is_followable": false
@@ -7374,7 +7374,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 305,
     "post_filing_win_rate": 50,
-    "post_filing_avg_return": 19.8,
+    "post_filing_avg_return": 19.9,
     "pre_filing_avg_gain": 0.8,
     "post_filing_sample_size": 2,
     "is_followable": false
@@ -8514,7 +8514,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 365,
     "post_filing_win_rate": 100,
-    "post_filing_avg_return": 68,
+    "post_filing_avg_return": 68.1,
     "pre_filing_avg_gain": 2.2,
     "post_filing_sample_size": 4,
     "is_followable": false
@@ -8574,7 +8574,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 315,
     "post_filing_win_rate": 100,
-    "post_filing_avg_return": 203.4,
+    "post_filing_avg_return": 203.5,
     "pre_filing_avg_gain": 0.3,
     "post_filing_sample_size": 1,
     "is_followable": false
@@ -9294,7 +9294,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 320,
     "post_filing_win_rate": 100,
-    "post_filing_avg_return": 431.9,
+    "post_filing_avg_return": 431.7,
     "pre_filing_avg_gain": -13,
     "post_filing_sample_size": 1,
     "is_followable": false
@@ -11394,7 +11394,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 412,
     "post_filing_win_rate": 0,
-    "post_filing_avg_return": -43.4,
+    "post_filing_avg_return": -43.1,
     "pre_filing_avg_gain": -0.6,
     "post_filing_sample_size": 1,
     "is_followable": false
@@ -12084,7 +12084,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 240,
     "post_filing_win_rate": 0,
-    "post_filing_avg_return": -12.6,
+    "post_filing_avg_return": -12.5,
     "pre_filing_avg_gain": 3.3,
     "post_filing_sample_size": 2,
     "is_followable": false
@@ -12474,7 +12474,7 @@
     "net_worth_source": "Annual Financial Disclosure (Schedule A & D)",
     "net_worth_rank": 430,
     "post_filing_win_rate": 100,
-    "post_filing_avg_return": 151.6,
+    "post_filing_avg_return": 151.5,
     "pre_filing_avg_gain": -5.2,
     "post_filing_sample_size": 1,
     "is_followable": false
