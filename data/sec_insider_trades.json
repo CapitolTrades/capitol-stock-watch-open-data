@@ -14,6 +14,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "ECX",
+    "company_name": "ECARX Holdings Inc.",
+    "insider_name": "Shen Ziyu",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-14",
+    "shares": 1019300,
+    "price": 0.93,
+    "value": 948561,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1965904/000110465926136732/0001104659-26-136732-index.htm"
+  },
+  {
+    "ticker": "BZUN",
+    "company_name": "Baozun Inc.",
+    "insider_name": "Qiu Wenbin",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-14",
+    "shares": 6250,
+    "price": 3.25,
+    "value": 20313,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1975717/000110465926136711/0001104659-26-136711-index.htm"
+  },
+  {
     "ticker": "GILD",
     "company_name": "GILEAD SCIENCES, INC.",
     "insider_name": "Cain Wettan Keeley M",
@@ -492,6 +522,36 @@
     "price": 67.25,
     "value": 67250,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1964476/000196447626000006/0001964476-26-000006-index.htm"
+  },
+  {
+    "ticker": "BZUN",
+    "company_name": "Baozun Inc.",
+    "insider_name": "Qiu Wenbin",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-10",
+    "filing_date": "2026-12-14",
+    "shares": 6100,
+    "price": 3.17,
+    "value": 19337,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1975717/000110465926136711/0001104659-26-136711-index.htm"
+  },
+  {
+    "ticker": "NTHI",
+    "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+    "insider_name": "Heshmatpour Amir F",
+    "insider_title": "CEO, President",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-10",
+    "filing_date": "2026-12-14",
+    "shares": 22430,
+    "price": 1,
+    "value": 22430,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1979414/000121390026129083/0001213900-26-129083-index.htm"
   },
   {
     "ticker": "IONQ",
