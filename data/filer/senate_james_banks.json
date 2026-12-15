@@ -48,11 +48,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": -0.62,
-        "public_gain_pct": -4.16,
-        "total_gain_pct": -4.81,
+        "public_gain_pct": -4.98,
+        "total_gain_pct": -5.63,
         "p_trade": 98.34,
         "p_file": 98.95,
-        "p_current": 103.07,
+        "p_current": 103.88,
         "lag_days": 5,
         "verdict": "neutral"
       }
@@ -87,11 +87,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": 1.91,
-        "public_gain_pct": 9.01,
-        "total_gain_pct": 10.75,
+        "public_gain_pct": 9.72,
+        "total_gain_pct": 11.44,
         "p_trade": 5.77,
         "p_file": 5.66,
-        "p_current": 5.15,
+        "p_current": 5.11,
         "lag_days": 2,
         "verdict": "dump_avoided"
       }
@@ -126,11 +126,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": 1.91,
-        "public_gain_pct": 9.01,
-        "total_gain_pct": 10.75,
+        "public_gain_pct": 9.72,
+        "total_gain_pct": 11.44,
         "p_trade": 5.77,
         "p_file": 5.66,
-        "p_current": 5.15,
+        "p_current": 5.11,
         "lag_days": 2,
         "verdict": "dump_avoided"
       }
@@ -165,11 +165,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": -0.62,
-        "public_gain_pct": -4.16,
-        "total_gain_pct": -4.81,
+        "public_gain_pct": -4.98,
+        "total_gain_pct": -5.63,
         "p_trade": 98.34,
         "p_file": 98.95,
-        "p_current": 103.07,
+        "p_current": 103.88,
         "lag_days": 5,
         "verdict": "neutral"
       }
@@ -262,11 +262,11 @@
       "ret_1y": 10.725207813229856,
       "window_advantage": {
         "hidden_gain_pct": -7.45,
-        "public_gain_pct": -7.43,
-        "total_gain_pct": -15.44,
+        "public_gain_pct": -8.07,
+        "total_gain_pct": -16.12,
         "p_trade": 147.13,
         "p_file": 158.09,
-        "p_current": 169.84,
+        "p_current": 170.84,
         "lag_days": 20,
         "verdict": "neutral"
       }
