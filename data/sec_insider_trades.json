@@ -316,6 +316,21 @@
   {
     "ticker": "LFMD",
     "company_name": "LifeMD, Inc.",
+    "insider_name": "Macrae Calum Archibald",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-15",
+    "shares": 10000,
+    "price": 1.46,
+    "value": 14600,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2022867/000091228226001669/0000912282-26-001669-index.htm"
+  },
+  {
+    "ticker": "LFMD",
+    "company_name": "LifeMD, Inc.",
     "insider_name": "Ditrolio Joseph",
     "insider_title": "Director",
     "transaction_type": "Purchase",
