@@ -48,11 +48,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": 8.05,
-        "public_gain_pct": 12.01,
-        "total_gain_pct": 19.09,
+        "public_gain_pct": 12.39,
+        "total_gain_pct": 19.45,
         "p_trade": 101.71,
         "p_file": 93.52,
-        "p_current": 82.29,
+        "p_current": 81.93,
         "lag_days": 36,
         "verdict": "dump_avoided"
       }
@@ -116,11 +116,11 @@
       "ret_1y": null,
       "window_advantage": {
         "hidden_gain_pct": 10.44,
-        "public_gain_pct": -16.75,
-        "total_gain_pct": -8.06,
+        "public_gain_pct": -15.66,
+        "total_gain_pct": -6.86,
         "p_trade": 32.38,
         "p_file": 35.76,
-        "p_current": 29.77,
+        "p_current": 30.16,
         "lag_days": 27,
         "verdict": "front_loaded"
       }
