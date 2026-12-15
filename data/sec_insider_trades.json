@@ -14,6 +14,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "YSG",
+    "company_name": "Yatsen Holding Ltd",
+    "insider_name": "Yang Donghao",
+    "insider_title": "Chief Financial Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-14",
+    "filing_date": "2026-12-15",
+    "shares": 706640,
+    "price": 0.13,
+    "value": 89390,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526496653/0001193125-26-496653-index.htm"
+  },
+  {
     "ticker": "IBEX",
     "company_name": "IBEX Ltd",
     "insider_name": "Jones John William",
@@ -297,6 +312,21 @@
     "price": 32.94,
     "value": 296460,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1648835/000091209326000122/0000912093-26-000122-index.htm"
+  },
+  {
+    "ticker": "YSG",
+    "company_name": "Yatsen Holding Ltd",
+    "insider_name": "Yang Donghao",
+    "insider_title": "Chief Financial Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-15",
+    "shares": 615660,
+    "price": 0.13,
+    "value": 78374,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526496653/0001193125-26-496653-index.htm"
   },
   {
     "ticker": "SYM",
