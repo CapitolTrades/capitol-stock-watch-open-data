@@ -4223,11 +4223,11 @@
       "ret_1y": -17.19233238745719,
       "window_advantage": {
         "hidden_gain_pct": 10.73,
-        "public_gain_pct": -1.4,
-        "total_gain_pct": 9.48,
+        "public_gain_pct": -0.72,
+        "total_gain_pct": 10.09,
         "p_trade": 97.02,
         "p_file": 86.61,
-        "p_current": 87.82,
+        "p_current": 87.23,
         "lag_days": 99,
         "verdict": "dump_avoided"
       }
