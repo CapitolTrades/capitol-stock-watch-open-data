@@ -22383,11 +22383,11 @@
       "ret_1y": -19.689450529197604,
       "window_advantage": {
         "hidden_gain_pct": 12.36,
-        "public_gain_pct": -13.08,
-        "total_gain_pct": 0.89,
+        "public_gain_pct": -9.42,
+        "total_gain_pct": 4.1,
         "p_trade": 78.57,
         "p_file": 68.86,
-        "p_current": 77.87,
+        "p_current": 75.35,
         "lag_days": 31,
         "verdict": "dump_avoided"
       }
@@ -31721,11 +31721,11 @@
       "ret_1y": -25.321556865561234,
       "window_advantage": {
         "hidden_gain_pct": -6.09,
-        "public_gain_pct": -9.61,
-        "total_gain_pct": -15.12,
+        "public_gain_pct": -12.54,
+        "total_gain_pct": -17.87,
         "p_trade": 91.74,
         "p_file": 86.15,
-        "p_current": 77.87,
+        "p_current": 75.35,
         "lag_days": 39,
         "verdict": "neutral"
       }
@@ -33590,11 +33590,11 @@
       "ret_1y": -25.321556865561234,
       "window_advantage": {
         "hidden_gain_pct": -5.3,
-        "public_gain_pct": -10.37,
-        "total_gain_pct": -15.12,
+        "public_gain_pct": -13.27,
+        "total_gain_pct": -17.87,
         "p_trade": 91.74,
         "p_file": 86.88,
-        "p_current": 77.87,
+        "p_current": 75.35,
         "lag_days": 38,
         "verdict": "neutral"
       }
@@ -47125,11 +47125,11 @@
       "ret_1y": -64.19914970233263,
       "window_advantage": {
         "hidden_gain_pct": 1.56,
-        "public_gain_pct": 43.99,
-        "total_gain_pct": 44.86,
+        "public_gain_pct": 43.78,
+        "total_gain_pct": 44.66,
         "p_trade": 49.51,
         "p_file": 48.74,
-        "p_current": 27.3,
+        "p_current": 27.4,
         "lag_days": 32,
         "verdict": "dump_avoided"
       }
@@ -52098,11 +52098,11 @@
       "ret_1y": -65.2072169337425,
       "window_advantage": {
         "hidden_gain_pct": -3.91,
-        "public_gain_pct": -57.11,
-        "total_gain_pct": -58.79,
+        "public_gain_pct": -56.95,
+        "total_gain_pct": -58.64,
         "p_trade": 66.24,
         "p_file": 63.65,
-        "p_current": 27.3,
+        "p_current": 27.4,
         "lag_days": 28,
         "verdict": "neutral"
       }
