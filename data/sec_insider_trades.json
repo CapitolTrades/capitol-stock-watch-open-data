@@ -344,6 +344,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1648835/000091209326000122/0000912093-26-000122-index.htm"
   },
   {
+    "ticker": "SCI",
+    "company_name": "SERVICE CORP INTERNATIONAL",
+    "insider_name": "Nash Elisabeth G.",
+    "insider_title": "Sr. V.P. Operations Services",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-11",
+    "filing_date": "2026-12-15",
+    "shares": 6850,
+    "price": 73.65,
+    "value": 504511,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1300936/000162828026079093/0001628280-26-079093-index.htm"
+  },
+  {
     "ticker": "XPEV",
     "company_name": "XPENG INC.",
     "insider_name": "Wang Fengying",
