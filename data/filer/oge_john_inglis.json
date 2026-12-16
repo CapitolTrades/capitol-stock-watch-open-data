@@ -1251,11 +1251,11 @@
       "ret_1y": -55.523916968636385,
       "window_advantage": {
         "hidden_gain_pct": -6.78,
-        "public_gain_pct": 79.41,
-        "total_gain_pct": 78.02,
+        "public_gain_pct": 80.0,
+        "total_gain_pct": 78.64,
         "p_trade": 17.56,
         "p_file": 18.75,
-        "p_current": 3.86,
+        "p_current": 3.75,
         "lag_days": null,
         "verdict": "dump_avoided"
       }
