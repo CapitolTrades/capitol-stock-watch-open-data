@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17 00:08:33 UTC",
+    "last_updated": "2026-12-17 05:56:34 UTC",
     "source": "Refinitiv / NYSE / Cboe Live Market Feed via Subversive Capital & SPDR",
     "tickers": {
       "democrats": "NANC",
@@ -65,9 +65,9 @@
         },
         {
           "month": "Dec",
-          "nanc": 101.9,
-          "spy": 101.7,
-          "cruz": 100.3
+          "nanc": 101.7,
+          "spy": 101.5,
+          "cruz": 100.5
         },
         {
           "month": "Now",
@@ -191,9 +191,9 @@
         },
         {
           "month": "Dec",
-          "nanc": 91.6,
-          "spy": 93.4,
-          "cruz": 89.2
+          "nanc": 91.3,
+          "spy": 93.2,
+          "cruz": 89.4
         },
         {
           "month": "Now",
