@@ -554,6 +554,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1778922/000119312526499634/0001193125-26-499634-index.htm"
   },
   {
+    "ticker": "GLRE",
+    "company_name": "GREENLIGHT CAPITAL RE, LTD.",
+    "insider_name": "Isaacs Ian",
+    "insider_title": "Director",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-15",
+    "filing_date": "2026-12-17",
+    "shares": 5000,
+    "price": 15.05,
+    "value": 75250,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1433548/000138561326000147/0001385613-26-000147-index.htm"
+  },
+  {
     "ticker": "HURN",
     "company_name": "Huron Consulting Group Inc.",
     "insider_name": "Roth James H",
