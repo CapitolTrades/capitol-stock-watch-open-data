@@ -77,11 +77,11 @@
       "ret_1y": -13.00428232913464,
       "window_advantage": {
         "hidden_gain_pct": 0.0,
-        "public_gain_pct": -163.3,
-        "total_gain_pct": -163.3,
+        "public_gain_pct": -163.32,
+        "total_gain_pct": -163.32,
         "p_trade": 114.27,
         "p_file": 114.27,
-        "p_current": 300.87,
+        "p_current": 300.9,
         "lag_days": 0,
         "verdict": "neutral"
       }
@@ -120,7 +120,7 @@
         "total_gain_pct": 81.71,
         "p_trade": 131.09,
         "p_file": 131.09,
-        "p_current": 23.97,
+        "p_current": 23.98,
         "lag_days": 0,
         "verdict": "dump_avoided"
       }
@@ -194,11 +194,11 @@
       "ret_1y": -13.00428232913464,
       "window_advantage": {
         "hidden_gain_pct": 0.0,
-        "public_gain_pct": -163.3,
-        "total_gain_pct": -163.3,
+        "public_gain_pct": -163.32,
+        "total_gain_pct": -163.32,
         "p_trade": 114.27,
         "p_file": 114.27,
-        "p_current": 300.87,
+        "p_current": 300.9,
         "lag_days": 0,
         "verdict": "neutral"
       }
@@ -233,11 +233,11 @@
       "ret_1y": -2.8567872906002454,
       "window_advantage": {
         "hidden_gain_pct": 0.0,
-        "public_gain_pct": -78.0,
-        "total_gain_pct": -78.0,
+        "public_gain_pct": -77.95,
+        "total_gain_pct": -77.95,
         "p_trade": 77.49,
         "p_file": 77.49,
-        "p_current": 137.93,
+        "p_current": 137.89,
         "lag_days": 0,
         "verdict": "neutral"
       }
@@ -272,11 +272,11 @@
       "ret_1y": -33.851441780399746,
       "window_advantage": {
         "hidden_gain_pct": 0.0,
-        "public_gain_pct": 6.29,
-        "total_gain_pct": 6.29,
+        "public_gain_pct": 6.33,
+        "total_gain_pct": 6.33,
         "p_trade": 55.33,
         "p_file": 55.33,
-        "p_current": 51.85,
+        "p_current": 51.83,
         "lag_days": 0,
         "verdict": "dump_avoided"
       }
@@ -340,11 +340,11 @@
       "ret_1y": -15.307893372696507,
       "window_advantage": {
         "hidden_gain_pct": 0.89,
-        "public_gain_pct": -163.3,
-        "total_gain_pct": -160.95,
+        "public_gain_pct": -163.32,
+        "total_gain_pct": -160.97,
         "p_trade": 115.3,
         "p_file": 114.27,
-        "p_current": 300.87,
+        "p_current": 300.9,
         "lag_days": 10,
         "verdict": "neutral"
       }
@@ -380,10 +380,10 @@
       "window_advantage": {
         "hidden_gain_pct": -1.34,
         "public_gain_pct": 81.71,
-        "total_gain_pct": 81.47,
+        "total_gain_pct": 81.46,
         "p_trade": 129.36,
         "p_file": 131.09,
-        "p_current": 23.97,
+        "p_current": 23.98,
         "lag_days": 10,
         "verdict": "dump_avoided"
       }
@@ -457,11 +457,11 @@
       "ret_1y": -15.307893372696507,
       "window_advantage": {
         "hidden_gain_pct": 0.89,
-        "public_gain_pct": -163.3,
-        "total_gain_pct": -160.95,
+        "public_gain_pct": -163.32,
+        "total_gain_pct": -160.97,
         "p_trade": 115.3,
         "p_file": 114.27,
-        "p_current": 300.87,
+        "p_current": 300.9,
         "lag_days": 10,
         "verdict": "neutral"
       }
@@ -496,11 +496,11 @@
       "ret_1y": -2.9850794165264034,
       "window_advantage": {
         "hidden_gain_pct": -1.85,
-        "public_gain_pct": -78.0,
-        "total_gain_pct": -81.3,
+        "public_gain_pct": -77.95,
+        "total_gain_pct": -81.24,
         "p_trade": 76.08,
         "p_file": 77.49,
-        "p_current": 137.93,
+        "p_current": 137.89,
         "lag_days": 10,
         "verdict": "neutral"
       }
@@ -535,11 +535,11 @@
       "ret_1y": -31.28730806058366,
       "window_advantage": {
         "hidden_gain_pct": -3.23,
-        "public_gain_pct": 6.29,
-        "total_gain_pct": 3.26,
+        "public_gain_pct": 6.33,
+        "total_gain_pct": 3.3,
         "p_trade": 53.6,
         "p_file": 55.33,
-        "p_current": 51.85,
+        "p_current": 51.83,
         "lag_days": 10,
         "verdict": "dump_avoided"
       }

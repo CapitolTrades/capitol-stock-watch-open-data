@@ -329,11 +329,11 @@
       "ret_1y": 12.986824845690068,
       "window_advantage": {
         "hidden_gain_pct": 9.65,
-        "public_gain_pct": 3.05,
-        "total_gain_pct": 12.99,
+        "public_gain_pct": 3.06,
+        "total_gain_pct": 13.01,
         "p_trade": 266.27,
         "p_file": 291.97,
-        "p_current": 300.87,
+        "p_current": 300.9,
         "lag_days": 31,
         "verdict": "front_loaded"
       }
