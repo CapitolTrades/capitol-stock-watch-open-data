@@ -14,6 +14,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "GAIIX",
+    "company_name": "Gladstone Alternative Income Fund",
+    "insider_name": "Gladstone David",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-17",
+    "filing_date": "2026-12-17",
+    "shares": 29621.2,
+    "price": 10.48,
+    "value": 310430,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2026098/000090019926000005/0000900199-26-000005-index.htm"
+  },
+  {
     "ticker": "URSB",
     "company_name": "URSB Bancorp, Inc.",
     "insider_name": "Kwasnik John F.",
@@ -27,6 +42,36 @@
     "price": 13.94,
     "value": 12546,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2114053/000143774926040127/0001437749-26-040127-index.htm"
+  },
+  {
+    "ticker": "ZD",
+    "company_name": "ZIFF DAVIS, INC.",
+    "insider_name": "Shah Vivek",
+    "insider_title": "Chief Executive Officer",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": true,
+    "transaction_date": "2026-12-16",
+    "filing_date": "2026-12-17",
+    "shares": 2650,
+    "price": 48.76,
+    "value": 129214,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1491021/000121465926015573/0001214659-26-015573-index.htm"
+  },
+  {
+    "ticker": "ZUMZ",
+    "company_name": "Zumiez Inc",
+    "insider_name": "Work Christopher Codington",
+    "insider_title": "Chief Financial Officer",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-16",
+    "filing_date": "2026-12-17",
+    "shares": 7497,
+    "price": 10.8,
+    "value": 81002,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1556913/000155691326000005/0001556913-26-000005-index.htm"
   },
   {
     "ticker": "AGPU",
@@ -552,6 +597,36 @@
     "price": 27.88,
     "value": 123681,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1778922/000119312526499634/0001193125-26-499634-index.htm"
+  },
+  {
+    "ticker": "JMIA",
+    "company_name": "Jumia Technologies AG",
+    "insider_name": "Hiridjee Hassanein Shahreza",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-15",
+    "filing_date": "2026-12-17",
+    "shares": 300000,
+    "price": 4.37,
+    "value": 1312110,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2118544/000206982226000002/0002069822-26-000002-index.htm"
+  },
+  {
+    "ticker": "ORI",
+    "company_name": "OLD REPUBLIC INTERNATIONAL CORP",
+    "insider_name": "Monroe Carolyn",
+    "insider_title": "SVP - Title Insurance",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-15",
+    "filing_date": "2026-12-17",
+    "shares": 7348,
+    "price": 37.81,
+    "value": 277828,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1990341/000007426026000118/0000074260-26-000118-index.htm"
   },
   {
     "ticker": "GLRE",
