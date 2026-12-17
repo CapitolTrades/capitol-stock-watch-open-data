@@ -14,6 +14,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "CMCL",
+    "company_name": "Caledonia Mining Corp Plc",
+    "insider_name": "Gapare Victor",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-16",
+    "filing_date": "2026-12-17",
+    "shares": 14494,
+    "price": 17.25,
+    "value": 249998,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2118983/000211898326000003/0002118983-26-000003-index.htm"
+  },
+  {
+    "ticker": "KEQU",
+    "company_name": "KEWAUNEE SCIENTIFIC CORP /DE/",
+    "insider_name": "Phillips Elizabeth D",
+    "insider_title": "SVP, People & Culture",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-16",
+    "filing_date": "2026-12-17",
+    "shares": 2899,
+    "price": 35,
+    "value": 101465,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1467437/000146743726000007/0001467437-26-000007-index.htm"
+  },
+  {
     "ticker": "LKFN",
     "company_name": "LAKELAND FINANCIAL CORP",
     "insider_name": "Welch M Scott",
@@ -477,6 +507,36 @@
     "price": 27.88,
     "value": 123681,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1778922/000119312526499634/0001193125-26-499634-index.htm"
+  },
+  {
+    "ticker": "NTB",
+    "company_name": "Bank of N.T. Butterfield & Son Ltd",
+    "insider_name": "Lynch Mark T",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-15",
+    "filing_date": "2026-12-17",
+    "shares": 1182,
+    "price": 50.38,
+    "value": 59543,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1829065/000165324226000190/0001653242-26-000190-index.htm"
+  },
+  {
+    "ticker": "CMCL",
+    "company_name": "Caledonia Mining Corp Plc",
+    "insider_name": "Chester Adam David Mark",
+    "insider_title": "General Counsel",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-15",
+    "filing_date": "2026-12-17",
+    "shares": 1719,
+    "price": 18.2,
+    "value": 31286,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2112450/000211245026000003/0002112450-26-000003-index.htm"
   },
   {
     "ticker": "CIEN",
