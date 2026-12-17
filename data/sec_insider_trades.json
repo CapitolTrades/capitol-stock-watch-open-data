@@ -554,6 +554,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1778922/000119312526499634/0001193125-26-499634-index.htm"
   },
   {
+    "ticker": "HURN",
+    "company_name": "Huron Consulting Group Inc.",
+    "insider_name": "Roth James H",
+    "insider_title": "Director",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": true,
+    "transaction_date": "2026-12-15",
+    "filing_date": "2026-12-17",
+    "shares": 500,
+    "price": 180.8,
+    "value": 90400,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1356185/000128984826000142/0001289848-26-000142-index.htm"
+  },
+  {
     "ticker": "TFSL",
     "company_name": "TFS Financial CORP",
     "insider_name": "Weir Daniel F",
@@ -42436,6 +42451,21 @@
     "price": 0.01,
     "value": 15002,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1202557/000120255726000006/0001202557-26-000006-index.htm"
+  },
+  {
+    "ticker": "VDTA",
+    "company_name": "Vertical Data Inc.",
+    "insider_name": "Soni Deven",
+    "insider_title": "Chairman, President and CEO",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-11-02",
+    "filing_date": "2026-12-17",
+    "shares": 83667,
+    "price": 3,
+    "value": 251001,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2116336/000211633626000004/0002116336-26-000004-index.htm"
   },
   {
     "ticker": "SMTK",
