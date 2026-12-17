@@ -14,6 +14,51 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "URSB",
+    "company_name": "URSB Bancorp, Inc.",
+    "insider_name": "Kwasnik John F.",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-17",
+    "filing_date": "2026-12-17",
+    "shares": 900,
+    "price": 13.94,
+    "value": 12546,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2114053/000143774926040127/0001437749-26-040127-index.htm"
+  },
+  {
+    "ticker": "AGPU",
+    "company_name": "AXE COMPUTE INC.",
+    "insider_name": "Miglino Christopher",
+    "insider_title": "CEO and Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-16",
+    "filing_date": "2026-12-17",
+    "shares": 5000,
+    "price": 4.77,
+    "value": 23850,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326008131/0001171843-26-008131-index.htm"
+  },
+  {
+    "ticker": "KEQU",
+    "company_name": "KEWAUNEE SCIENTIFIC CORP /DE/",
+    "insider_name": "Gardner Donald T. III",
+    "insider_title": "Chief Financial Officer",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-16",
+    "filing_date": "2026-12-17",
+    "shares": 14602,
+    "price": 34.77,
+    "value": 507712,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1775052/000177505226000009/0001775052-26-000009-index.htm"
+  },
+  {
     "ticker": "CMCL",
     "company_name": "Caledonia Mining Corp Plc",
     "insider_name": "Gapare Victor",
@@ -507,6 +552,21 @@
     "price": 27.88,
     "value": 123681,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1778922/000119312526499634/0001193125-26-499634-index.htm"
+  },
+  {
+    "ticker": "TFSL",
+    "company_name": "TFS Financial CORP",
+    "insider_name": "Weir Daniel F",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-15",
+    "filing_date": "2026-12-17",
+    "shares": 16500,
+    "price": 14.01,
+    "value": 231165,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1936663/000193666326000012/0001936663-26-000012-index.htm"
   },
   {
     "ticker": "ASYS",
