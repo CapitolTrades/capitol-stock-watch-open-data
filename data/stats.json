@@ -1,16 +1,16 @@
 {
-  "totalTrades": 72855,
-  "totalFilers": 454,
+  "totalTrades": 72865,
+  "totalFilers": 455,
   "totalFilings": 56180,
   "totalParsedFilings": 7220,
   "lateFilings": 21908,
-  "estVolumeUsd": 8350803388,
+  "estVolumeUsd": 8353135398,
   "dateRange": {
     "from": "2011-06-20",
     "to": "2026-12-14"
   },
   "bySource": {
-    "house_clerk": 47021,
+    "house_clerk": 47031,
     "oge_executive": 15451,
     "senate_efd": 10383
   },
@@ -18,7 +18,7 @@
     "medianDaysToFile": 32,
     "p90DaysToFile": 235,
     "maxDaysToFile": 4049,
-    "tradesWithLag": 70118,
+    "tradesWithLag": 70128,
     "lateCount": 21908,
     "buckets": [
       {
@@ -30,13 +30,13 @@
       {
         "key": "15-30",
         "label": "15-30d",
-        "count": 20918,
+        "count": 20925,
         "late": false
       },
       {
         "key": "30-45",
         "label": "30-45d",
-        "count": 15254,
+        "count": 15257,
         "late": false
       },
       {
@@ -59,8 +59,8 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T16:02:28.875Z",
-  "last_updated": "2026-12-17 16:02:28 UTC",
-  "trades_count": 6668,
-  "last_updated_iso": "2026-12-17T16:02:28.875Z"
+  "generatedAt": "2026-12-17T17:02:51.915Z",
+  "last_updated": "2026-12-17 17:02:51 UTC",
+  "trades_count": 6678,
+  "last_updated_iso": "2026-12-17T17:02:51.915Z"
 }
