@@ -14,6 +14,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "FRAF",
+    "company_name": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
+    "insider_name": "Kerlin Stanley J",
+    "insider_title": "Director",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-18",
+    "filing_date": "2026-12-18",
+    "shares": 200,
+    "price": 64.08,
+    "value": 12816,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1370014/000137001426000006/0001370014-26-000006-index.htm"
+  },
+  {
     "ticker": "VIAV",
     "company_name": "VIAVI SOLUTIONS INC.",
     "insider_name": "Mcnab Paul",
