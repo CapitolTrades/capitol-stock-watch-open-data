@@ -764,6 +764,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007603/0001477932-26-007603-index.htm"
   },
   {
+    "ticker": "INVZ",
+    "company_name": "Innoviz Technologies Ltd.",
+    "insider_name": "Luski Ido",
+    "insider_title": "Chief Operating Officer",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-16",
+    "filing_date": "2026-12-18",
+    "shares": 8300,
+    "price": 1.84,
+    "value": 15250,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2087694/000117891326005781/0001178913-26-005781-index.htm"
+  },
+  {
     "ticker": "BZUN",
     "company_name": "Baozun Inc.",
     "insider_name": "Qiu Wenbin",
