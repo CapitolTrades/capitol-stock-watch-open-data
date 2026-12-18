@@ -5320,11 +5320,11 @@
       "ret_1y": -0.9663899998681793,
       "window_advantage": {
         "hidden_gain_pct": 6.83,
-        "public_gain_pct": -0.5,
-        "total_gain_pct": 6.37,
+        "public_gain_pct": -2.12,
+        "total_gain_pct": 4.85,
         "p_trade": 136.59,
         "p_file": 127.26,
-        "p_current": 127.89,
+        "p_current": 129.96,
         "lag_days": 17,
         "verdict": "dump_avoided"
       }
