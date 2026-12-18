@@ -59,6 +59,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1411833/000141183326000016/0001411833-26-000016-index.htm"
   },
   {
+    "ticker": "PBF",
+    "company_name": "PBF Energy Inc.",
+    "insider_name": "Andriola Steven John",
+    "insider_title": "Controller & CAO",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-17",
+    "filing_date": "2026-12-18",
+    "shares": 1736,
+    "price": 55.13,
+    "value": 95706,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2090605/000119312526502474/0001193125-26-502474-index.htm"
+  },
+  {
     "ticker": "VIAV",
     "company_name": "VIAVI SOLUTIONS INC.",
     "insider_name": "Siebert Kevin Christopher",

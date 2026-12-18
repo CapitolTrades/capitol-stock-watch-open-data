@@ -918,11 +918,11 @@
       "ret_1y": -32.76933086402683,
       "window_advantage": {
         "hidden_gain_pct": -0.62,
-        "public_gain_pct": -53.84,
-        "total_gain_pct": -54.79,
+        "public_gain_pct": -54.0,
+        "total_gain_pct": -54.96,
         "p_trade": 171.28,
         "p_file": 172.34,
-        "p_current": 265.13,
+        "p_current": 265.41,
         "lag_days": 23,
         "verdict": "neutral"
       }
