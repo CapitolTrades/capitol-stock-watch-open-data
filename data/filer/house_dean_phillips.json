@@ -6001,11 +6001,11 @@
       "ret_1y": 126.56249099721546,
       "window_advantage": {
         "hidden_gain_pct": 3.13,
-        "public_gain_pct": -60.61,
-        "total_gain_pct": -59.38,
+        "public_gain_pct": -60.4,
+        "total_gain_pct": -59.17,
         "p_trade": 9.6,
         "p_file": 9.9,
-        "p_current": 3.9,
+        "p_current": 3.92,
         "lag_days": 32,
         "verdict": "neutral"
       }
