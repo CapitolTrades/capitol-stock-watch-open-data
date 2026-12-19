@@ -21224,11 +21224,11 @@
       "ret_1y": 9.717014622854485,
       "window_advantage": {
         "hidden_gain_pct": 9.96,
-        "public_gain_pct": -296.63,
-        "total_gain_pct": -257.14,
+        "public_gain_pct": -296.06,
+        "total_gain_pct": -256.63,
         "p_trade": 29.33,
         "p_file": 26.41,
-        "p_current": 104.75,
+        "p_current": 104.6,
         "lag_days": 30,
         "verdict": "dump_avoided"
       }
