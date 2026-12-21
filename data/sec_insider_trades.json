@@ -3959,6 +3959,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007603/0001477932-26-007603-index.htm"
   },
   {
+    "ticker": "CVSI",
+    "company_name": "CV Sciences, Inc.",
+    "insider_name": "Cheever Charlie E III",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-16",
+    "filing_date": "2026-12-21",
+    "shares": 1732353,
+    "price": 0.01,
+    "value": 17324,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1510964/000120255726000015/0001202557-26-000015-index.htm"
+  },
+  {
     "ticker": "PUBM",
     "company_name": "PubMatic, Inc.",
     "insider_name": "Kumar Mukul",
