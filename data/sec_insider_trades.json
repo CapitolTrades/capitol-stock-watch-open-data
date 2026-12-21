@@ -59,6 +59,36 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2012446/000147793226007647/0001477932-26-007647-index.htm"
   },
   {
+    "ticker": "PGR",
+    "company_name": "PROGRESSIVE CORP/OH/",
+    "insider_name": "Clawson William L. II",
+    "insider_title": "Chief Human Resources Officer",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": true,
+    "transaction_date": "2026-12-18",
+    "filing_date": "2026-12-21",
+    "shares": 2734,
+    "price": 227.38,
+    "value": 621657,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1898852/000008066126000398/0000080661-26-000398-index.htm"
+  },
+  {
+    "ticker": "GLRE",
+    "company_name": "GREENLIGHT CAPITAL RE, LTD.",
+    "insider_name": "Isaacs Ian",
+    "insider_title": "Director",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-18",
+    "filing_date": "2026-12-21",
+    "shares": 5000,
+    "price": 14.72,
+    "value": 73600,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1433548/000138561326000152/0001385613-26-000152-index.htm"
+  },
+  {
     "ticker": "NBBK",
     "company_name": "NB Bancorp, Inc.",
     "insider_name": "Evangelista Paul A",
