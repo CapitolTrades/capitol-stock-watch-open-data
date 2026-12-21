@@ -14,6 +14,21 @@
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2144081/000091228226001553/0000912282-26-001553-index.htm"
   },
   {
+    "ticker": "CIVB",
+    "company_name": "CIVISTA BANCSHARES, INC.",
+    "insider_name": "Weaks Nathan E",
+    "insider_title": "Insider",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-21",
+    "filing_date": "2026-12-21",
+    "shares": 500,
+    "price": 24.57,
+    "value": 12283,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1941388/000119312526504574/0001193125-26-504574-index.htm"
+  },
+  {
     "ticker": "ASPI",
     "company_name": "ASP Isotopes Inc.",
     "insider_name": "Ryan Robert John Andrew",
@@ -42,6 +57,21 @@
     "price": 2.77,
     "value": 65709,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2012446/000147793226007647/0001477932-26-007647-index.htm"
+  },
+  {
+    "ticker": "COHN",
+    "company_name": "Cohen & Co Inc.",
+    "insider_name": "Pooler Joseph W. Jr.",
+    "insider_title": "EVP, CFO and Treasurer",
+    "transaction_type": "Sale",
+    "transaction_code": "S",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-18",
+    "filing_date": "2026-12-21",
+    "shares": 10691,
+    "price": 8.38,
+    "value": 89556,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1478247/000110465926139463/0001104659-26-139463-index.htm"
   },
   {
     "ticker": "TROX",
