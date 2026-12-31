@@ -1374,11 +1374,11 @@
       "ret_1y": 70.61934467087234,
       "window_advantage": {
         "hidden_gain_pct": -64.17,
-        "public_gain_pct": 20.35,
-        "total_gain_pct": -30.76,
+        "public_gain_pct": 20.25,
+        "total_gain_pct": -30.92,
         "p_trade": 603.22,
         "p_file": 990.32,
-        "p_current": 788.79,
+        "p_current": 789.75,
         "lag_days": 305,
         "verdict": "dump_avoided"
       }
