@@ -8,7 +8,7 @@
     "state": "CA",
     "agency": null,
     "level": null,
-    "office": "U.S. Representative · CA-03",
+    "office": "U.S. Representative \u00b7 CA-03",
     "photo_url": "https://unitedstates.github.io/images/congress/225x275/G000559.jpg",
     "net_worth_min": 800000,
     "net_worth_max": 2200000,
@@ -74,7 +74,17 @@
       "ret_since": null,
       "excess_since": null,
       "ret_30d": null,
-      "ret_1y": null
+      "ret_1y": null,
+      "window_advantage": {
+        "hidden_gain_pct": 5.71,
+        "public_gain_pct": -261.65,
+        "total_gain_pct": -240.99,
+        "p_trade": 38.16,
+        "p_file": 35.98,
+        "p_current": 130.12,
+        "lag_days": 7,
+        "verdict": "dump_avoided"
+      }
     },
     {
       "id": "house_20020278_t2",
