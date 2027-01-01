@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-31T17:51:06.993Z",
+  "generatedAt": "2027-01-01T00:04:53.781Z",
   "sources": {
     "house": {
-      "outcome": "====================================================================== Congressional Stock Disclosure Sync Starting: 2026-12-31T17:48:59.754080+00:00 ====================================================================== Loaded existing database: 9817 trades across 456 filers Fetching House Clerk disclosures index for 2026: https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026FD.ZIP Discovered 538 total PTR filings across [2026] Unprocessed digital PTR filings to parse: 0 All digital disclosures are already synchronized. Updating timestamps. Sync complete. success",
-      "lastAttempt": "2026-12-31T17:51:06.993Z",
-      "lastSuccessfulRun": null
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T00:04:53.781Z",
+      "lastSuccessfulRun": "2027-01-01T00:04:53.781Z"
     },
     "senate": {
       "outcome": "failure",
-      "lastAttempt": "2026-12-31T17:51:06.993Z",
+      "lastAttempt": "2027-01-01T00:04:53.781Z",
       "lastSuccessfulRun": null
     },
     "benchmark": {
-      "outcome": "Syncing Congressional Benchmark Index ($NANC vs $GOP vs $SPY)... Successfully generated C:\\Users\\Micha\\OneDrive\\Documentos\\StockTracker\\scripts\\..\\public\\data\\benchmark.json at 2026-12-31 17:49:02 UTC! Prices: NANC=$47.19, SPY=$719.51, GOP=$40.35 success",
-      "lastAttempt": "2026-12-31T17:51:06.993Z",
-      "lastSuccessfulRun": null
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T00:04:53.781Z",
+      "lastSuccessfulRun": "2027-01-01T00:04:53.781Z"
     },
     "advantage": {
-      "outcome": "============================================================ Computing 'Window of Advantage' (Pre vs Post-Disclosure Alpha) ============================================================ Loaded 9817 trades from trades.json Targeting top 1500 distinct tickers (1109 recent + 391 historical)... Need to fetch prices for 227 tickers (1273 cached with 15y depth)... Fetched 86 tickers in 5.10s! Enriched 4679 / 9817 trades in trades.json:   - Front-Loaded Moves (Early pump before filing): 468   - Retail Runway (Post-filing upside captured): 607   - Downside Avoided (Sales before drop): 1511 Enriched 362 / 456 filer files with Window of Advantage data! success",
-      "lastAttempt": "2026-12-31T17:51:06.993Z",
-      "lastSuccessfulRun": null
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T00:04:53.781Z",
+      "lastSuccessfulRun": "2027-01-01T00:04:53.781Z"
     },
     "insider": {
-      "outcome": "≡ƒöä [SEC Form 4] Starting automated live EDGAR Form 4 scan for Double Whammy signals... Loaded 3801 existing corporate insider records. ≡ƒôí Fetching SEC EDGAR Form 4 Feed (page 1, start=0)... ≡ƒôí Fetching SEC EDGAR Form 4 Feed (page 2, start=100)... ≡ƒôí Fetching SEC EDGAR Form 4 Feed (page 3, start=200)...  ΓÜí [NEW INSIDER BUY] $ISD ΓÇö Cignarella Robert (Insider) bought 8,900 shares ($99,445) on 2026-12-29  ≡ƒö╗ [NEW INSIDER SALE] $BNY ΓÇö Minaya Jose (Senior Executive VP) sold 3,520 shares ($499,783) on 2026-12-28  ≡ƒö╗ [NEW INSIDER SALE] $ACRS ΓÇö Walker Neal (CEO) sold 144,170 shares ($525,817) on 2026-12-28  ≡ƒö╗ [NEW INSIDER SALE] $ACRS ΓÇö Walker Neal (CEO) sold 144,170 shares ($509,872) on 2026-12-29  ≡ƒö╗ [NEW INSIDER SALE] $ACRS ΓÇö Walker Neal (CEO) sold 144,169 shares ($497,556) on 2026-12-30  ≡ƒö╗ [NEW INSIDER SALE] $ACRS ΓÇö Balthaser Kevin (Chief Financial Officer) sold 100,257 shares ($370,570) on 2026-12-28  ≡ƒö╗ [NEW INSIDER SALE] $GSAT ΓÇö Ponder L Barbee IV (General Counsel) sold 1,152 shares ($100,862) on 2026-12-28  ≡ƒö╗ [NEW INSIDER SALE] $GSAT ΓÇö Ponder L Barbee IV (General Counsel) sold 1,453 shares ($127,577) on 2026-12-30  ΓÜí [NEW INSIDER BUY] $TEAM ΓÇö Cannon-brookes Michael (CEO, Co-Founder) bought 5,584 shares ($712,810) on 2026-12-29  ΓÜí [NEW INSIDER BUY] $TEAM ΓÇö Cannon-brookes Michael (CEO, Co-Founder) bought 1,159 shares ($149,628) on 2026-12-29  ΓÜí [NEW INSIDER BUY] $TEAM ΓÇö Cannon-brookes Michael (CEO, Co-Founder) bought 6,457 shares ($829,275) on 2026-12-29  ΓÜí [NEW INSIDER BUY] $TEAM ΓÇö Cannon-brookes Michael (CEO, Co-Founder) bought 200 shares ($26,020) on 2026-12-29  Scan complete. Scanned 300 Form 4 filings. Found 12 new high-conviction open-market purchases (Code P >= $10K). Γ£à Saved 3813 total corporate insider records to public/data/sec_insider_trades.json. success",
-      "lastAttempt": "2026-12-31T17:51:06.993Z",
-      "lastSuccessfulRun": null
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T00:04:53.781Z",
+      "lastSuccessfulRun": "2027-01-01T00:04:53.781Z"
     },
     "institutional": {
-      "outcome": "[SEC 13F] superinvestor_13f.json is 0.0d old (< 7d). Skipping refresh. success",
-      "lastAttempt": "2026-12-31T17:51:06.993Z",
-      "lastSuccessfulRun": null
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T00:04:53.781Z",
+      "lastSuccessfulRun": "2027-01-01T00:04:53.781Z"
     },
     "news": {
-      "outcome": "[update_ticker_news] Universe: 3862 tickers | Selected this run: 500 (budget=500) [update_ticker_news] Progress 300/500 (14.9s) | withNews=257 empty=46 [update_ticker_news] Progress 500/500 (24.1s) | withNews=417 empty=81 [update_ticker_news] Completed in 24.2s across 26 bucket files (419 with articles, 81 without matches). success",
-      "lastAttempt": "2026-12-31T17:51:06.993Z",
-      "lastSuccessfulRun": null
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T00:04:53.781Z",
+      "lastSuccessfulRun": "2027-01-01T00:04:53.781Z"
     }
   },
   "note": "Step outcomes indicate process completion, not verified source freshness or new records."
