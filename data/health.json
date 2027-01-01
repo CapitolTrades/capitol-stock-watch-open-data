@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2027-01-01T02:23:08.736Z",
+  "generatedAt": "2027-01-01T03:03:07.500Z",
   "sources": {
     "house": {
-      "outcome": "====================================================================== Congressional Stock Disclosure Sync Starting: 2027-01-01T02:21:18.323006+00:00 ====================================================================== Loaded existing database: 9817 trades across 456 filers Fetching House Clerk disclosures index for 2027: https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2027FD.ZIP House Clerk index request failed with status 404 Fetching House Clerk disclosures index for 2026: https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026FD.ZIP Discovered 539 total PTR filings across [2027, 2026] Unprocessed digital PTR filings to parse: 0 All digital disclosures are already synchronized. Updating timestamps. Sync complete. success",
-      "lastAttempt": "2027-01-01T02:23:08.736Z",
-      "lastSuccessfulRun": "2027-01-01T02:02:42.728Z"
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T03:03:07.500Z",
+      "lastSuccessfulRun": "2027-01-01T03:03:07.500Z"
     },
     "senate": {
       "outcome": "failure",
-      "lastAttempt": "2027-01-01T02:23:08.736Z",
+      "lastAttempt": "2027-01-01T03:03:07.500Z",
       "lastSuccessfulRun": null
     },
     "benchmark": {
-      "outcome": "Syncing Congressional Benchmark Index ($NANC vs $GOP vs $SPY)... Successfully generated C:\\Users\\Micha\\OneDrive\\Documentos\\StockTracker\\scripts\\..\\public\\data\\benchmark.json at 2027-01-01 02:21:21 UTC! Prices: NANC=$47.36, SPY=$723.41, GOP=$40.46 success",
-      "lastAttempt": "2027-01-01T02:23:08.736Z",
-      "lastSuccessfulRun": "2027-01-01T02:02:42.728Z"
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T03:03:07.500Z",
+      "lastSuccessfulRun": "2027-01-01T03:03:07.500Z"
     },
     "advantage": {
-      "outcome": "============================================================ Computing 'Window of Advantage' (Pre vs Post-Disclosure Alpha) ============================================================ Loaded 9817 trades from trades.json Targeting top 1500 distinct tickers (1109 recent + 391 historical)... Need to fetch prices for 227 tickers (1273 cached with 15y depth)... Fetched 86 tickers in 5.06s! Enriched 7368 / 9817 trades in trades.json:   - Front-Loaded Moves (Early pump before filing): 1400   - Retail Runway (Post-filing upside captured): 613   - Downside Avoided (Sales before drop): 1918 Enriched 362 / 456 filer files with Window of Advantage data! success",
-      "lastAttempt": "2027-01-01T02:23:08.736Z",
-      "lastSuccessfulRun": "2027-01-01T02:02:42.728Z"
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T03:03:07.500Z",
+      "lastSuccessfulRun": "2027-01-01T03:03:07.500Z"
     },
     "insider": {
-      "outcome": "≡ƒöä [SEC Form 4] Starting automated live EDGAR Form 4 scan for Double Whammy signals... Loaded 3889 existing corporate insider records. ≡ƒôí Fetching SEC EDGAR Form 4 Feed (page 1, start=0)... ≡ƒôí Fetching SEC EDGAR Form 4 Feed (page 2, start=100)... ≡ƒôí Fetching SEC EDGAR Form 4 Feed (page 3, start=200)...  Scan complete. Scanned 300 Form 4 filings. Found 0 new high-conviction open-market purchases (Code P >= $10K). No new insider purchases found. Existing dataset remains current. success",
-      "lastAttempt": "2027-01-01T02:23:08.736Z",
-      "lastSuccessfulRun": "2027-01-01T02:02:42.728Z"
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T03:03:07.500Z",
+      "lastSuccessfulRun": "2027-01-01T03:03:07.500Z"
     },
     "institutional": {
-      "outcome": "[SEC 13F] superinvestor_13f.json is 0.4d old (< 7d). Skipping refresh. success",
-      "lastAttempt": "2027-01-01T02:23:08.736Z",
-      "lastSuccessfulRun": "2027-01-01T02:02:42.728Z"
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T03:03:07.500Z",
+      "lastSuccessfulRun": "2027-01-01T03:03:07.500Z"
     },
     "news": {
-      "outcome": "[update_ticker_news] Universe: 3862 tickers | Selected this run: 500 (budget=500) [update_ticker_news] Progress 300/500 (12.5s) | withNews=238 empty=63 [update_ticker_news] Progress 500/500 (20.7s) | withNews=383 empty=117 [update_ticker_news] Completed in 20.7s across 26 bucket files (383 with articles, 117 without matches). success",
-      "lastAttempt": "2027-01-01T02:23:08.736Z",
-      "lastSuccessfulRun": "2027-01-01T02:02:42.728Z"
+      "outcome": "success",
+      "lastAttempt": "2027-01-01T03:03:07.500Z",
+      "lastSuccessfulRun": "2027-01-01T03:03:07.500Z"
     }
   },
   "note": "Step outcomes indicate process completion, not verified source freshness or new records."
