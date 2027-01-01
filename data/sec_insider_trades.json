@@ -1,5 +1,21 @@
 [
   {
+    "ticker": "SNES",
+    "company_name": "SenesTech, Inc.",
+    "insider_name": "Glenbrook Capital Management",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-31",
+    "filing_date": "2026-12-31",
+    "filing_date_verified": true,
+    "shares": 27206,
+    "price": 0.73,
+    "value": 19768,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1680378/000173112226001611/0001731122-26-001611-index.htm"
+  },
+  {
     "ticker": "BETA",
     "company_name": "BETA Technologies, Inc.",
     "insider_name": "Clark Kyle",
@@ -206,6 +222,22 @@
     "price": 2.69,
     "value": 271279,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000097/0001373604-26-000097-index.htm"
+  },
+  {
+    "ticker": "SNES",
+    "company_name": "SenesTech, Inc.",
+    "insider_name": "Glenbrook Capital Management",
+    "insider_title": "10% Principal Owner",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-30",
+    "filing_date": "2026-12-31",
+    "filing_date_verified": true,
+    "shares": 26185,
+    "price": 0.66,
+    "value": 17188,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1680378/000173112226001611/0001731122-26-001611-index.htm"
   },
   {
     "ticker": "BETA",
@@ -1694,6 +1726,22 @@
     "price": 182.15,
     "value": 2160348,
     "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/1834152/000119312526515471/0001193125-26-515471-index.htm"
+  },
+  {
+    "ticker": "SRXH",
+    "company_name": "SRX Global Inc.",
+    "insider_name": "Bastola Nirmal",
+    "insider_title": "Insider",
+    "transaction_type": "Purchase",
+    "transaction_code": "P",
+    "is_10b5_1": false,
+    "transaction_date": "2026-12-28",
+    "filing_date": "2026-12-31",
+    "filing_date_verified": true,
+    "shares": 57040,
+    "price": 0.35,
+    "value": 19998,
+    "sec_form4_url": "https://www.sec.gov/Archives/edgar/data/2172946/000119380526001701/0001193805-26-001701-index.htm"
   },
   {
     "ticker": "BNY",
