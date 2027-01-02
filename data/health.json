@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2027-01-02T06:02:54.106Z",
+  "generatedAt": "2027-01-02T07:03:02.360Z",
   "sources": {
     "house": {
       "outcome": "success",
-      "lastAttempt": "2027-01-02T06:02:54.106Z",
-      "lastSuccessfulRun": "2027-01-02T06:02:54.106Z"
+      "lastAttempt": "2027-01-02T07:03:02.360Z",
+      "lastSuccessfulRun": "2027-01-02T07:03:02.360Z"
     },
     "senate": {
       "outcome": "failure",
-      "lastAttempt": "2027-01-02T06:02:54.106Z",
+      "lastAttempt": "2027-01-02T07:03:02.360Z",
       "lastSuccessfulRun": null
     },
     "benchmark": {
       "outcome": "success",
-      "lastAttempt": "2027-01-02T06:02:54.106Z",
-      "lastSuccessfulRun": "2027-01-02T06:02:54.106Z"
+      "lastAttempt": "2027-01-02T07:03:02.360Z",
+      "lastSuccessfulRun": "2027-01-02T07:03:02.360Z"
     },
     "advantage": {
       "outcome": "success",
-      "lastAttempt": "2027-01-02T06:02:54.106Z",
-      "lastSuccessfulRun": "2027-01-02T06:02:54.106Z"
+      "lastAttempt": "2027-01-02T07:03:02.360Z",
+      "lastSuccessfulRun": "2027-01-02T07:03:02.360Z"
     },
     "insider": {
       "outcome": "success",
-      "lastAttempt": "2027-01-02T06:02:54.106Z",
-      "lastSuccessfulRun": "2027-01-02T06:02:54.106Z"
+      "lastAttempt": "2027-01-02T07:03:02.360Z",
+      "lastSuccessfulRun": "2027-01-02T07:03:02.360Z"
     },
     "institutional": {
       "outcome": "success",
-      "lastAttempt": "2027-01-02T06:02:54.106Z",
-      "lastSuccessfulRun": "2027-01-02T06:02:54.106Z"
+      "lastAttempt": "2027-01-02T07:03:02.360Z",
+      "lastSuccessfulRun": "2027-01-02T07:03:02.360Z"
     },
     "news": {
       "outcome": "success",
-      "lastAttempt": "2027-01-02T06:02:54.106Z",
-      "lastSuccessfulRun": "2027-01-02T06:02:54.106Z"
+      "lastAttempt": "2027-01-02T07:03:02.360Z",
+      "lastSuccessfulRun": "2027-01-02T07:03:02.360Z"
     }
   },
   "note": "Step outcomes indicate process completion, not verified source freshness or new records."
